@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_alphapose_model.pth",
+      "run": "pp_alphapose",
+      "sha256": "6516d8d9b881dbbff48dc87bcce7e4bb7d126d92837ff808bf86f8e41266a714",
+      "mb": 14.7
+    }
+  ]
+}
