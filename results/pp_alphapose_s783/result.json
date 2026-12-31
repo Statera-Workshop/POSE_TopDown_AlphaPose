@@ -1,0 +1,31 @@
+{
+  "model": "pp_alphapose_s783",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9984352506728422,
+  "baseline": 0.6730299805971084,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.773
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 05:21:41",
+  "extra": {
+    "params": 3651506,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 783,
+    "bs": 16,
+    "simple_reference": 0.6730299805971084,
+    "train_min": 4.2,
+    "peak_vram_gb": 1.1,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.9582934783399104,
+  "last10_loss": 0.09093612123901645,
+  "steps": 12000,
+  "gpu_h": 0.069,
+  "end": "2026-12-31 05:25:51"
+}
